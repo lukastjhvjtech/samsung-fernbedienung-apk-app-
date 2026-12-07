@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV-Fernbedienung</string>
+    <string name="tab_ir">Infrarot</string>
+    <string name="tab_net">WLAN / Netzwerk</string>
+    <string name="power">⏻</string>
+    <string name="scan">TV suchen</string>
+    <string name="no_tv">Kein TV gefunden. Beide Geräte müssen im selben WLAN sein.</string>
+    <string name="ir_missing">Dieses Handy hat keinen Infrarot-Sender.\nDas Galaxy S20 FE 5G besitzt leider KEIN IR-Feature – bitte den Reiter „WLAN / Netzwerk“ nutzen (Samsung-TVs unterstützen DLNA/Chromecast).</string>
+</resources>

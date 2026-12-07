@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_bg">#0D1117</color>
+    <string name="app_name">TV-Fernbedienung</string>
+    <string name="ir_missing">Dieses Handy hat keinen Infrarot-Sender.\nDas Galaxy S20 FE 5G besitzt leider KEIN IR-Feature – bitte den Reiter „WLAN / Netzwerk“ nutzen (Samsung-TVs unterstützen DLNA/Chromecast).</string>
+    <string name="no_tv">Kein TV gefunden. Beide Geräte müssen im selben WLAN sein.</string>
+    <string name="power">⏻</string>
+    <string name="scan">TV suchen</string>
+    <string name="tab_ir">Infrarot</string>
+    <string name="tab_net">WLAN / Netzwerk</string>
+    <style name="RemoteKey" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="Theme.TVRemote" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#1E88E5</item>
+        <item name="android:statusBarColor">#0D1117</item>
+        <item name="android:windowBackground">#0D1117</item>
+    </style>
+</resources>
