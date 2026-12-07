@@ -1,0 +1,38 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'de.example.tvremote'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "de.example.tvremote"
+        minSdk 24          // Galaxy S20 FE 5G (Android 10+) wird abgedeckt
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.create("release") {
+                storeFile file("../tvremote.jks")
+                storePassword "tvremote"
+                keyAlias "tvremote"
+                keyPassword "tvremote"
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+}

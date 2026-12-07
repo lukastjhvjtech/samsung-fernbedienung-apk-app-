@@ -1,0 +1,4 @@
+#Mon Dec 07 10:44:56 UTC 2026
+base.0=/workspace/TV-Remote/app/build/intermediates/dex/release/mergeDexRelease/classes.dex
+renamed.0=classes.dex
+path.0=classes.dex
